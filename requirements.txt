@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+python-dotenv
+PyPDF2
+SpeechRecognition
+audio-recorder-streamlit
+gTTS
+requests
+beautifulsoup4
+Pillow
